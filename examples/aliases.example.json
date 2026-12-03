@@ -1,0 +1,14 @@
+{
+  "aliases": {
+    "INBOX": "00_Inbox",
+    "P1": "Paper1_Project",
+    "P2": "Paper2_Project",
+    "TOPIC_A": "01_Topic_A",
+    "TOPIC_B": "02_Topic_B"
+  },
+  "stage_tags": [
+    "#1_triage",
+    "#2_reading",
+    "#5_cited"
+  ]
+}
